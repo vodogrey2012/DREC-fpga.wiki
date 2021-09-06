@@ -2,7 +2,7 @@
 |:-:| ----------------------------------------------------- |:-------------:| ---- | ---- |
 | 1 | [Введение. Логические элементы, критические пути.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/01.pdf) |  |  |  [Критический путь](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/01/1.pdf) |
 | 2 | [Маршрут проектирования цифровых ИС, verilog, обзор используемых САПР.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/02.pdf) |  | [Стандарт](https://www.eg.bucknell.edu/~csci320/2016-fall/wp-content/uploads/2015/08/verilog-std-1364-2005.pdf) [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Инструкция 2](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [Инструкция 3](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Свои триггеры](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/02/2.pdf) |
-| 3 | [Интерфейсы (7seg, spi, uart, jtag). Библиотека IP блоков.]() |  |  |  |
+| 3 | [Интерфейсы (7seg, spi, uart, jtag).](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/03.pdf) |  |  | [Интерфейсы](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/03/3.pdf) |
 | 4 | [Параметры синхросигналов, временные параметры триггеров, constraints.]() |  |  |  |
 | 5 | [Библиотека IP блоков, память, RAM.]() |  |  |  |
 | 6 | [DDL, прямой и статистический методы внутреннего измерения синхросигналов.]() |  |  |  |
