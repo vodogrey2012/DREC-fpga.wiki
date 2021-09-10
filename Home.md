@@ -1,15 +1,15 @@
-| # | Слайды                                                 | Видео        | Литература | Задания |
-|:-:| ----------------------------------------------------- |:-------------:| ---- | ---- |
-| 1 | [Введение. Логические элементы, критические пути. Маршрут проектирования цифровых ИС.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/01.pdf) |  | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) |  [Критический путь](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/01/1.pdf) |
-| 2 | [Интерфейсы (7seg, spi, uart, AMBA APB), verilog, обзор используемых САПР.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/02.pdf) | [Запись](https://drive.google.com/file/d/1x0bKN08Z5OTlJRgRP1fs1jwb343uEFK3/view?usp=sharing) | [Стандарт](https://www.eg.bucknell.edu/~csci320/2016-fall/wp-content/uploads/2015/08/verilog-std-1364-2005.pdf) [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Инструкция 2](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [Инструкция 3](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Свои триггеры](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/02/2.pdf) |
-| 3 | [ JTAG, IP-блоки, quartus.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/03.pdf) |  | [Schematic](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/schematic_v200.pdf) | [Интерфейсы](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/03/3.pdf) |
-| 4 | [Параметры синхросигналов, временные параметры триггеров, constraints.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/04.pdf) |  | [Constraints](https://www.intel.com/content/www/us/en/programmable/documentation/grc1529967026944.html) [sdc](https://www.intel.com/content/www/us/en/programmable/quartushelp/13.0/mergedProjects/tafs/tafs/tcl_pkg_sdc_ver_1.5.htm) |  |
-| 5 | [Библиотека IP блоков, память, RAM.]() |  |  |  |
+| # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
+|:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
+| 1 | [Введение. Логические элементы, критические пути. Маршрут проектирования цифровых ИС.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/01.pdf) | |  | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) |  [Критический путь](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/01/1.pdf) |
+| 2 | [Интерфейсы (7seg, spi, uart, AMBA APB), verilog, обзор используемых САПР.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/02.pdf) | [Делитель частоты](https://github.com/vodogrey2012/DREC-fpga/tree/main/lecture%20code/02) |[Запись](https://drive.google.com/file/d/1x0bKN08Z5OTlJRgRP1fs1jwb343uEFK3/view?usp=sharing) | [Стандарт](https://www.eg.bucknell.edu/~csci320/2016-fall/wp-content/uploads/2015/08/verilog-std-1364-2005.pdf) [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Инструкция 2](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [Инструкция 3](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Свои триггеры](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/02/2.pdf) |
+| 3 | [ JTAG, IP-блоки, quartus.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/03.pdf) | | | [Schematic](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/schematic_v200.pdf) | [Интерфейсы](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/03/3.pdf) |
+| 4 | [Параметры синхросигналов, временные параметры триггеров, constraints.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/04.pdf) | | | [Constraints](https://www.intel.com/content/www/us/en/programmable/documentation/grc1529967026944.html) [sdc](https://www.intel.com/content/www/us/en/programmable/quartushelp/13.0/mergedProjects/tafs/tafs/tcl_pkg_sdc_ver_1.5.htm) |  |
+| 5 | [Библиотека IP блоков, память, RAM.]() | | |  |  |
 | 6 | [DDL, прямой и статистический методы внутреннего измерения синхросигналов.]() |  |  |  |
-| 7 | [Метастабильность триггеров, CDC.]() |  |  |  |
-| 8 | [Структурная схема PLL, DPLL.]() |  |  |  |
-| 9 | [LFSR, TRNG.]() |  |  |  |
-| 10| [Верификация: скановые цепи, ATPG, UVM.]() |  |  |  |
+| 7 | [Метастабильность триггеров, CDC.]() | |  |  |  |
+| 8 | [Структурная схема PLL, DPLL.]() |  |  |  |  |
+| 9 | [LFSR, TRNG.]() |  |  |  |  |
+| 10| [Верификация: скановые цепи, ATPG, UVM.]() |  |  |  |  |
 
 ## Литература
 * Основы языка проектирования цифровой аппаратуры Verilog / Соловьев В.В.
