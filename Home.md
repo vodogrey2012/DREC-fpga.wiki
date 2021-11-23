@@ -11,7 +11,7 @@
 | 9 | [FSM.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/09.pdf) | [Проект](https://github.com/vodogrey2012/DREC-fpga/tree/main/lecture%20code/09/lesson_9f_0) | [Запись](https://drive.google.com/file/d/13jtTVcENhoNNByujlwFSRymYbOjtTnNY/view?usp=sharing) | [Статья](http://www.sunburst-design.com/papers/CummingsSNUG2019SV_FSM1.pdf) | Нет |
 | 10 | [Структурная схема PLL, ADPLL.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/10.pdf) |  | [Запись](https://drive.google.com/file/d/13xSXZzUpRb7Fct1d1BHMCQqwlI5RI6Om/view?usp=sharing) | [ADPLL1](https://ieeexplore.ieee.org/document/9008149), [ADPLL2](https://ieeexplore.ieee.org/document/7566239), [ADPLL3](https://ieeexplore.ieee.org/document/1022634) | [Сравнение фаз](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/10/10.pdf) |
 | 11 | [CDR.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/11.pdf) |  | [Запись]([Запись]) | [Re-timers](https://www.intel.com/content/dam/www/public/us/en/documents/white-papers/serial-bus-white-paper.pdf), [RX, TX Cyclone IV](https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-iv/cyiv-52001.pdf) | [8b/10b](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/11/11.pdf) |
-| 12| [Верификация: скановые цепи, ATPG, UVM.]() |  |  |  |  |
+| 12| [Верификация: ATPG, скановые цепи, UVM.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/12.pdf) |  |  | [Quartus flows](http://www2.mbari.org/~coletti/dropbox/Altera%20Quartus%20II%20Version%209.0/quartusii_handbook_9.0.pdf) | Нет |
 
 ## Литература
 * Основы языка проектирования цифровой аппаратуры Verilog / Соловьев В.В.
