@@ -1,3 +1,22 @@
+## Весна
+| # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
+|:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
+| 1 | [Введение. Маршрут проектирования цифровых ИС.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 2 | [Цифровые элементы. Структура ПЛИС.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 3 | [Временные параметры. Критический путь.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 4 | [Верилог. Верификация модулей.]() | | | | |
+| 5 | [IP-блоки, quartus.]() | | | | |
+| 6 | [Интерфейсы (7seg, spi, uart).]() | | | | |
+| 7 | [Библиотека IP блоков, Flash, RAMs.]() | | | | |
+| 8 | [Chip planner, кольцевые генераторы.]() | | | | |
+| 9 | [Метастабильность триггеров, TRNG.]() | | | | |
+| 10 | [FSM.]() | | | | |
+| 11 | [CDC.]() | | | | |
+| 12 | [PLL, CDR.]() | | | | |
+
+
+
+## Осень
 | # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
 |:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
 | 1 | [Введение. Логические элементы, критические пути. Маршрут проектирования цифровых ИС.](https://github.com/vodogrey2012/DREC-fpga/blob/main/slides/01.pdf) |  | [Запись](https://drive.google.com/file/d/1H3bsIv5wFaj1dNIhaBT2E6w-91Rp38dN/view?usp=sharing)  | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) |  [Критический путь](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/01/1.pdf) |
