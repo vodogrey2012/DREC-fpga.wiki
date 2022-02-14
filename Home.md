@@ -2,7 +2,7 @@
 | # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
 |:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
 | 1 | [Введение. Маршрут проектирования цифровых ИС.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
-| 2 | [Цифровые элементы. Структура ПЛИС.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 2 | [Цифровые элементы. Базовые блоки.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
 | 3 | [Временные параметры. Критический путь.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
 | 4 | [Верилог. Верификация модулей.]() | | | | |
 | 5 | [IP-блоки, quartus.]() | | | | |
