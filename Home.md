@@ -1,8 +1,8 @@
 ## Весна
 | # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
 |:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
-| 1 | [Введение. Маршрут проектирования цифровых ИС.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
-| 2 | [Цифровые элементы. Базовые блоки.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 1 | [Введение. Маршрут проектирования цифровых ИС.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/01.pdf) | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 2 | [Цифровые элементы. Базовые блоки.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/02.pdf) | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | [Декодер](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/02/2.pdf) |
 | 3 | [Временные параметры. Критический путь.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
 | 4 | [Верилог. Верификация модулей.]() | | | | |
 | 5 | [IP-блоки, quartus.]() | | | | |
