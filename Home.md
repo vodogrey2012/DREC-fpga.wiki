@@ -1,10 +1,10 @@
 ## Весна
 | # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
 |:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
-| 1 | [Введение. Маршрут проектирования цифровых ИС.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/01.pdf) | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
-| 2 | [Цифровые элементы. Базовые блоки.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/02.pdf) | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | [Декодер](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/02/2.pdf) |
-| 3 | [Верилог. Верификация модулей.]() | | | | |
-| 4 | [Временные параметры. Критический путь.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 1 | [Введение. Маршрут проектирования цифровых ИС.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/01.pdf) | | |  | |
+| 2 | [Цифровые элементы. Базовые блоки.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/02.pdf) | | | [Стандарт](https://www.eg.bucknell.edu/~csci320/2016-fall/wp-content/uploads/2015/08/verilog-std-1364-2005.pdf) [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Инструкция 2](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [Инструкция 3](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Декодер](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/02/2.pdf) |
+| 3 | [Верилог. Верификация модулей.]() | | | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | |
+| 4 | [Временные параметры. Критический путь.]() | | |  | |
 | 5 | [IP-блоки, quartus.]() | | | | |
 | 6 | [Интерфейсы (7seg, spi, uart).]() | | | | |
 | 7 | [Библиотека IP блоков, Flash, RAMs.]() | | | | |
