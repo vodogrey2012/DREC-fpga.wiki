@@ -6,7 +6,8 @@
 | 3 | Верилог. Верификация модулей. | [Делитель частоты](https://github.com/vodogrey2012/DREC-fpga/tree/spring/lecture%20code/03) | [Запись](https://drive.google.com/file/d/1tA753stlnng8sbFTv4WaALCPiVO38_k7/view) | [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) | [Свои триггеры](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/02/2.pdf) |
 | 4 | Верилог продолжение. Quartus. | [Проект](https://github.com/vodogrey2012/DREC-fpga/tree/spring/lecture%20code/04) | [Запись](https://drive.google.com/file/d/1_mmECebLur6ohCwrBiW2AiDdKMnNEYIk/view?usp=drivesdk)  | [Schematic](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/schematic_v200.pdf) | [Счетчик.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/04/4.pdf) |
 | 5 | [Параметры синхросигналов, временные параметры триггеров, constraints.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/04.pdf) | | | [Constraints](https://www.intel.com/content/www/us/en/programmable/documentation/grc1529967026944.html), [sdc](https://www.intel.com/content/www/us/en/programmable/quartushelp/13.0/mergedProjects/tafs/tafs/tcl_pkg_sdc_ver_1.5.htm), [Design Guidelines](https://www.intel.co.jp/content/dam/www/programmable/us/en/pdfs/literature/an/an545.pdf) | [Критический путь.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/05/5.pdf) |
-| 6 | [Интерфейсы (7seg, spi, uart).]() | | | | |
+| 6 | [Параметры синхросигналов, измерение.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/05.pdf) | | | | |
+| 7 | [Параметры синхросигналов, TDC.](https://github.com/vodogrey2012/DREC-fpga/blob/spring/slides/06.pdf) | | | | |
 | 7 | [Библиотека IP блоков, Flash, RAMs.]() | | | | |
 | 8 | [Chip planner, кольцевые генераторы.]() | | | | |
 | 9 | [Метастабильность триггеров, TRNG.]() | | | | |
