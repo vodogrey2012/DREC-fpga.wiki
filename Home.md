@@ -1,7 +1,7 @@
 ## Осень 2022
 | # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
 |:-:| -----------------------------------------------------  |:------------:|:-------------:| ---- | ---- |
-| 1 | [Введение. Маршрут проектирования цифровых ИС](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/01_1.pdf), [Цифровые элемненты](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/01_2.pdf) | | | [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Инструкция 2](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [Инструкция 3](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Декодер](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/02/2.pdf) |
+| 1 | [Введение. Маршрут проектирования цифровых ИС](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/01_1.pdf), [Цифровые элемненты](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/02_2.pdf) | | | [Инструкция 1](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Icarus-Verilog-and-GTKWave#icarus-verilog-и-gtkwave) [Инструкция 2](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181) [Инструкция 3](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/USB-Blaster) | [Декодер](https://github.com/vodogrey2012/DREC-fpga/blob/spring/problems/02/2.pdf) |
 
 
 ## Весна
