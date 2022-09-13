@@ -1,0 +1,2 @@
+Чтобы скачать и установить ПО нужно следовать [инструкции](https://github.com/viktor-prutyanov/drec-fpga-intro/wiki/Quartus-18.1#quartus-181).
+К сожалению, авторизоваться на сайте Intel сейчас не получится, так что вот ссылки для скачивания [linux](https://cdrdv2.intel.com/v1/dl/downloadStart/665988/666036?filename=Quartus-lite-18.1.0.625-linux.tar) (лучше его, потому что все остальные инструкции тоже на линуксу), [windows](https://cdrdv2.intel.com/v1/dl/downloadStart/665990/666029?filename=Quartus-lite-18.1.0.625-windows.tar).
