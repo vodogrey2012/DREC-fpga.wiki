@@ -6,6 +6,9 @@
 | 3 | Базовый проект | [Моргаем лампочкой](https://github.com/vodogrey2012/DREC-fpga/tree/autumn/lecture%20code/03) | | [Инструкция Quartus](https://github.com/vodogrey2012/DREC-fpga/wiki/Quartus-18.1), [Верилог](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/VerilogLessons.pdf) | В 4-й паре |
 | 4 | [Память](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/04.pdf) | | | [Schematic](https://github.com/vodogrey2012/DREC-fpga/blob/main/docs/schematic_v200.pdf) | [Семисегментные индикаторы проект](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/problems/3-4/1.pdf) |
 | 5 | [Метастабильность триггеров](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/05.pdf) | | | [CDC](http://www.sunburst-design.com/papers/CummingsSNUG2008Boston_CDC.pdf), [Constraints](https://www.intel.com/content/www/us/en/programmable/documentation/grc1529967026944.html) | |
+| 6 | [TRNG, TDC](https://github.com/vodogrey2012/DREC-fpga/blob/autumn/slides/06.pdf) | [TRNG](https://github.com/vodogrey2012/DREC-fpga/tree/autumn/lecture%20code/08/lesson_8f_0) | | [CDC](http://www.sunburst-design.com/papers/CummingsSNUG2008Boston_CDC.pdf), [Constraints](https://www.intel.com/content/www/us/en/programmable/documentation/grc1529967026944.html) | [Исследование TRNG](https://github.com/vodogrey2012/DREC-fpga/blob/main/problems/08/08.pdf) |
+
+
 
 ## Весна
 | # | Слайды                                                 | Код с лекции | Видео        | Литература | Задания |
